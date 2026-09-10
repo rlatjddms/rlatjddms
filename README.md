@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:89F7FE,100:66A6FF&height=180&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=45&fontColor=ffffff&fontAlignY=38&v=2"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4FC79,100:96E6A1&height=180&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=45&fontColor=ffffff&fontAlignY=38&v=3"/>
 
 ## 🛠️ Tech Stack
 
